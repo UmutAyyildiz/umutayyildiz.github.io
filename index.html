@@ -35,7 +35,7 @@ figure{margin:0;padding:1rem;background:var(--panel);border:1px solid var(--line
 <p>I built a ROS 2 navigation stack for a differential-drive robot using simulated pose data. The mapper handled both supplied occupancy grids and Gazebo worlds with no prebuilt map. The stack combined A* replanning, waypoint tracking, and LiDAR-based recovery.</p>
 <h3>Design decision</h3><p>In tight corridors, commanding a distant goal made the robot cut corners. I switched to shorter, line-of-sight waypoints and made the controller slow down or rotate before moving forward when it was poorly aligned.</p>
 
-<ul class="tags" aria-label="Tools and methods"><li>ROS 2</li><li>Gazebo</li><li>Docker</li><li>RViz</li><li>A* planning</li></ul></div>
+<ul class="tags" aria-label="Tools and methods"><li>ROS 2</li><li>Gazebo</li><li>Docker</li><li>RViz</li><li>A* planning</li></ul><h3>Project files</h3><div class="downloads"><a href="maze.pdf" download>Final report · PDF</a><a href="astar_nav.py" download>A* navigation · Python</a></div></div>
 <figure>
 <video controls playsinline preload="none" poster="maze-ng-poster.jpg" aria-label="Autonomous navigation in the Maze NG Gazebo simulation" aria-describedby="maze-video-caption">
 <source src="maze-ng-demo.mp4" type="video/mp4">
@@ -48,7 +48,7 @@ figure{margin:0;padding:1rem;background:var(--panel);border:1px solid var(--line
 <div><p class="label">Kinematics &amp; Dynamics of Robots · Fall 2025</p><h2>UR5 pick-and-place</h2><p class="result">I modeled a <strong>six-axis UR5</strong> and evaluated its 6×6 Jacobian in MATLAB at the pick pose.</p>
 <p>For our team’s cube transfer task, I derived the forward and inverse kinematics, the geometric Jacobian, and a simplified model of shoulder and elbow dynamics.</p>
 <h3>How I checked the model</h3><p>I used the manufacturer’s Denavit–Hartenberg parameters for the numerical evaluation. My teammate handled the Gazebo demonstration.</p>
-<ul class="tags" aria-label="Tools and methods"><li>MATLAB</li><li>Robot kinematics</li><li>Jacobian analysis</li><li>Manipulator dynamics</li></ul></div>
+<ul class="tags" aria-label="Tools and methods"><li>MATLAB</li><li>Robot kinematics</li><li>Jacobian analysis</li><li>Manipulator dynamics</li></ul><h3>Project files</h3><div class="downloads"><a href="ur5.pdf" download>Team report · PDF</a><a href="ur5-slides.pdf" download>Presentation · PDF</a><a href="ur5_jacobian.m" download>Jacobian · MATLAB</a></div></div>
 <div class="media"><figure><video controls playsinline preload="none" poster="ur5.jpg" aria-label="Team simulation in Gazebo"><source src="ur5.mp4" type="video/mp4"><a href="ur5.mp4">Open video</a></video><figcaption>Team simulation in Gazebo. My teammate ran the simulation using the UR5 model. I developed the kinematics, Jacobian and simplified dynamics.</figcaption></figure><details><summary>Task schematic</summary><figure><svg viewBox="0 0 420 235" role="img" aria-labelledby="arm-art"><title id="arm-art">Illustration of a robot arm moving a cube between pick and place locations</title>
 <path d="M30 194h360" stroke="#59717a" stroke-width="2"/><rect x="42" y="168" width="58" height="25" rx="4" fill="#56737d"/>
 <path d="M74 171l66-98 86 23 56 32v26" fill="none" stroke="#a9bec6" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
@@ -62,7 +62,7 @@ figure{margin:0;padding:1rem;background:var(--panel);border:1px solid var(--line
 <p>Our team developed a concept for helping park rangers locate lost hikers. The project ended at the design stage, before fabrication or flight testing.</p>
 <h3>Design decision</h3><p>I modeled scanning, position reporting, and monitoring environmental conditions as concurrent activities. That made it clear that reporting a candidate did not have to interrupt the search.</p>
 
-<ul class="tags" aria-label="Tools and methods"><li>Functional analysis</li><li>Requirements traceability</li><li>Verification planning</li><li>draw.io</li></ul></div>
+<ul class="tags" aria-label="Tools and methods"><li>Functional analysis</li><li>Requirements traceability</li><li>Verification planning</li><li>draw.io</li></ul><h3>Project files</h3><div class="downloads"><a href="drone.pdf" download>Team design report · PDF</a><a href="drone-slides.pdf" download>Presentation · PDF</a></div></div>
 <figure><svg viewBox="0 0 420 237" role="img" aria-labelledby="rescue-art"><title id="rescue-art">Search phase forks into simultaneous scanning, position reporting, and terrain monitoring</title><g fill="none" stroke="#97eccd" stroke-width="2"><path d="M210 71v30M72 140v-39h276v39M210 101v39"/></g>
 <g fill="#20323a" stroke="#59717a" stroke-width="2"><rect x="132" y="22" width="156" height="49" rx="8"/><rect x="9" y="140" width="126" height="65" rx="8"/><rect x="147" y="140" width="126" height="65" rx="8"/><rect x="285" y="140" width="126" height="65" rx="8"/></g>
 <g text-anchor="middle" fill="#e9f3f3" font-size="17"><text x="210" y="53">Conduct search</text><text x="72" y="179">Scan area</text><text x="210" y="169">Report<tspan x="210" dy="20">position</tspan></text><text x="348" y="169">Monitor<tspan x="348" dy="20">terrain</tspan></text></g></svg>
@@ -73,7 +73,7 @@ figure{margin:0;padding:1rem;background:var(--panel);border:1px solid var(--line
 <p>I assembled and tested a wearable elbow exoskeleton using a kit from CCNY’s Advanced Mechatronics Lab. I calibrated the load cell against known weights and ran three control experiments: position control, admittance control, and a virtual wall.</p>
 <h3>What the tests showed</h3><p>In the admittance test, the servo moved the joint in response to applied force. The virtual-wall test explored how a controller can resist movement at a prescribed boundary.</p>
 
-<ul class="tags" aria-label="Tools and methods"><li>Arduino Uno</li><li>Load-cell calibration</li><li>Servo feedback</li><li>Admittance control</li></ul></div>
+<ul class="tags" aria-label="Tools and methods"><li>Arduino Uno</li><li>Load-cell calibration</li><li>Servo feedback</li><li>Admittance control</li></ul><h3>Project files</h3><div class="downloads"><a href="elbow.pdf" download>Lab report · PDF</a><a href="elbow-slides.pdf" download>Presentation · PDF</a></div></div>
 <figure><img src="elbow-cad.jpg" width="574" height="523" style="display:block;width:100%;height:auto;border-radius:.65rem" alt="CAD rendering of the bent elbow exoskeleton with slotted brackets for adjustable straps"><figcaption>My proposed strap-based exoskeleton design from Figure 3 of the lab report. I used the lab kit for the controller tests.</figcaption></figure>
 </article>
 <article class="case" id="jumping-mechanism">
@@ -82,7 +82,7 @@ figure{margin:0;padding:1rem;background:var(--panel);border:1px solid var(--line
 <h3>Using slip as a trigger</h3>
 <p>We covered part of a motor-driven wheel with rubber. As the rubber gripped a spoke, the wheel pulled the upper frame down and loaded the torsion springs. When the bare section reached the spoke, the wheel slipped. The springs released, launching the mechanism. The rubber then caught the spoke again to start the next cycle.</p>
 
-<ul class="tags" aria-label="Tools and methods"><li>SolidWorks Motion</li><li>3D printing</li><li>Prototype testing</li></ul></div>
+<ul class="tags" aria-label="Tools and methods"><li>SolidWorks Motion</li><li>3D printing</li><li>Prototype testing</li></ul><h3>Project files</h3><div class="downloads"><a href="jump.pdf" download>Team report · PDF</a></div></div>
 <div class="media"><figure><video controls playsinline preload="none" poster="jump.jpg" aria-label="Physical test of the assembled prototype"><source src="jump.mp4" type="video/mp4"><a href="jump.mp4">Open video</a></video><figcaption>Physical test of the assembled prototype. The ruler beside the frame provides a reference for jump height.</figcaption></figure><details><summary>Prototype photo</summary><figure><img src="jumping-mechanism.jpg" width="960" height="1280" style="display:block;width:100%;height:auto;border-radius:.65rem" alt="Side view of the red printed frame with a torsion spring between the plates and a battery mounted above the motor"><figcaption>Assembled prototype with onboard battery and spring release.</figcaption></figure></details></div>
 </article>
 <section id="skills" aria-labelledby="technical"><h2 id="technical">Technical skills</h2>

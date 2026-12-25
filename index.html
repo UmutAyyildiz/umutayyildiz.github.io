@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Umut Ayyildiz’s engineering portfolio, featuring autonomous navigation, robot arm modeling, search-and-rescue systems design, and wearable robotics.">
+<meta name="robots" content="noindex,nofollow">
+<title>Umut Ayyildiz | Engineering Portfolio</title>
+<style>
+:root{color-scheme:dark;--bg:#10171c;--panel:#142128;--ink:#f1f4f4;--muted:#b5c3ca;--accent:#97eccd;--line:#374b52}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,sans-serif}a{color:var(--accent);text-underline-offset:.25em}
+a:focus-visible{outline:3px solid #ffeaae;outline-offset:5px}.wrap{width:min(69rem,100% - 3rem);margin-inline:auto}.skip{position:absolute;top:-7rem;left:1rem;background:var(--bg);padding:.65rem;z-index:1}.skip:focus{top:1rem}
+header{border-bottom:1px solid var(--line)}.top,footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1rem}.top a:first-child{color:var(--ink);font-weight:750;text-decoration:none}.top a{padding-block:.28rem}.hero{padding-block:clamp(3rem,8vw,6.4rem) clamp(2.8rem,6vw,4.6rem)}.label{font-size:.875rem;letter-spacing:.115em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 .65rem}
+h1,h2,h3,p{margin-top:0}h1,h2{letter-spacing:-.035em;line-height:1.1}h1{font-size:clamp(2.3rem,7.5vw,5.8rem);max-width:16ch;margin-bottom:1.25rem}h2{font-size:clamp(1.85rem,4vw,3.2rem);margin-bottom:.8rem}h3{font-size:1.1rem;margin-bottom:.32rem}.lede{max-width:49rem;font-size:clamp(1.06rem,2.4vw,1.3rem);color:var(--muted);margin-bottom:1.65rem}
+.jump{display:flex;flex-wrap:wrap;gap:.55rem .7rem}.jump a{border:1px solid var(--line);border-radius:2rem;padding:.45rem .8rem;text-decoration:none}.jump a:hover{background:var(--panel);text-decoration:underline}.case{scroll-margin-top:1rem;border-top:1px solid var(--line);padding-block:clamp(2.6rem,6vw,4.7rem);display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,1fr);gap:clamp(1.4rem,5vw,4.7rem);align-items:center}
+.case p:not(.label){color:var(--muted);max-width:58ch}.case p.result{color:var(--ink);border-left:3px solid var(--accent);padding-left:.85rem}.tags{margin:1.05rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.45rem;list-style:none}.tags li{border:1px solid var(--line);border-radius:.4rem;padding:.1rem .52rem;color:var(--muted);font-size:.875rem}
+figure{margin:0;padding:1rem;background:var(--panel);border:1px solid var(--line);border-radius:1.1rem}svg{display:block;width:100%;height:auto}video{display:block;width:100%;height:auto;border-radius:.55rem;background:#0d1619}figcaption{color:var(--muted);font-size:.875rem;margin:.6rem .3rem .25rem}footer{border-top:1px solid var(--line);color:var(--muted)}footer p{margin:0}
+@media(max-width:46rem){.case{grid-template-columns:1fr}.wrap{width:calc(100% - 2rem)}figure{padding:.7rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.downloads{display:flex;flex-wrap:wrap;gap:.5rem 1rem;font-size:.94rem}.downloads a{padding:.3rem 0;text-underline-offset:.25em}.media details{margin-top:1rem}.media summary{cursor:pointer;padding:.4rem 0;font-weight:600}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:1rem 1.5rem}.primary{background:var(--accent);color:var(--bg);font-weight:700;text-decoration:none;padding:.7rem 1rem;border-radius:.55rem}.primary:hover{background:var(--ink)}#projects{padding-bottom:1.6rem}#selected,#technical{font-size:clamp(1.55rem,3vw,2.1rem);margin-bottom:1.3rem}#skills{border-top:1px solid var(--line);padding:3rem 0}dl{display:grid;grid-template-columns:minmax(13rem,1fr) 3fr;gap:1rem}dt{font-weight:650}dd{margin:0;color:var(--muted)}@media(max-width:46rem){dl{display:block}dd{margin-bottom:1rem}.top{flex-wrap:wrap}.actions{gap:.8rem 1rem}}section{scroll-margin-top:1.5rem}</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap top"><a href="#top">Engineering portfolio</a><a href="#skills">Technical skills</a></div></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="intro">
+<p class="label">Systems engineer · Robotics &amp; mechanical engineering</p>
+<h1 id="intro">Umut Ayyildiz</h1>
+<p class="lede">I work on rail electronics at Wabtec, where I manage hundreds of requirements in IBM DOORS across four electromechanical products. I’m also pursuing an M.S. in Mechanical Engineering at Johns Hopkins University, focusing on robotics, dynamics, and controls.</p>
+<div class="actions"><a class="primary" href="Umut-Ayyildiz-Resume.pdf" download>Download résumé ↓</a><a href="https://www.linkedin.com/in/umutayyildiz/">LinkedIn</a><a href="#projects">View projects</a></div>
+</section>
+<section id="projects" aria-labelledby="selected"><h2 id="selected">Selected projects</h2>
+<nav class="jump" aria-label="Jump to a project"><a href="#maze">Autonomous navigation</a><a href="#ur5">UR5 modeling</a><a href="#rescue">Rescue drone design</a><a href="#exoskeleton">Elbow exoskeleton</a><a href="#jumping-mechanism">Jumping mechanism</a></nav>
+</section>
+<article class="case" id="maze">
+<div><p class="label">Intro to Robotics · Spring 2026</p><h2>Autonomous maze navigation</h2><p class="result"><strong>9 of 9 goals reached</strong> across three simulated Gazebo mazes without manual control.</p>
+<p>I built a ROS 2 navigation stack for a differential-drive robot using simulated pose data. The mapper handled both supplied occupancy grids and Gazebo worlds with no prebuilt map. The stack combined A* replanning, waypoint tracking, and LiDAR-based recovery.</p>
+<h3>Design decision</h3><p>In tight corridors, commanding a distant goal made the robot cut corners. I switched to shorter, line-of-sight waypoints and made the controller slow down or rotate before moving forward when it was poorly aligned.</p>
+
+<ul class="tags" aria-label="Tools and methods"><li>ROS 2</li><li>Gazebo</li><li>Docker</li><li>RViz</li><li>A* planning</li></ul></div>
+<figure>
+<video controls playsinline preload="none" poster="maze-ng-poster.jpg" aria-label="Autonomous navigation in the Maze NG Gazebo simulation" aria-describedby="maze-video-caption">
+<source src="maze-ng-demo.mp4" type="video/mp4">
+<a href="maze-ng-demo.mp4">Open the Maze NG video</a>
+</video>
+<figcaption id="maze-video-caption">The robot navigates Maze NG autonomously, using A* to plan its route and replan as needed. It reaches all three goals without manual control. Gazebo simulation · 55 seconds · no audio.</figcaption>
+</figure>
+</article>
+<article class="case" id="ur5">
+<div><p class="label">Kinematics &amp; Dynamics of Robots · Fall 2025</p><h2>UR5 pick-and-place</h2><p class="result">I modeled a <strong>six-axis UR5</strong> and evaluated its 6×6 Jacobian in MATLAB at the pick pose.</p>
+<p>For our team’s cube transfer task, I derived the forward and inverse kinematics, the geometric Jacobian, and a simplified model of shoulder and elbow dynamics.</p>
+<h3>How I checked the model</h3><p>I used the manufacturer’s Denavit–Hartenberg parameters for the numerical evaluation. My teammate handled the Gazebo demonstration.</p>
+<ul class="tags" aria-label="Tools and methods"><li>MATLAB</li><li>Robot kinematics</li><li>Jacobian analysis</li><li>Manipulator dynamics</li></ul></div>
+<div class="media"><figure><video controls playsinline preload="none" poster="ur5.jpg" aria-label="Team simulation in Gazebo"><source src="ur5.mp4" type="video/mp4"><a href="ur5.mp4">Open video</a></video><figcaption>Team simulation in Gazebo. My teammate ran the simulation using the UR5 model. I developed the kinematics, Jacobian and simplified dynamics.</figcaption></figure><details><summary>Task schematic</summary><figure><svg viewBox="0 0 420 235" role="img" aria-labelledby="arm-art"><title id="arm-art">Illustration of a robot arm moving a cube between pick and place locations</title>
+<path d="M30 194h360" stroke="#59717a" stroke-width="2"/><rect x="42" y="168" width="58" height="25" rx="4" fill="#56737d"/>
+<path d="M74 171l66-98 86 23 56 32v26" fill="none" stroke="#a9bec6" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#142128" stroke="#97eccd" stroke-width="3"><circle cx="74" cy="169" r="11"/><circle cx="140" cy="73" r="11"/><circle cx="226" cy="96" r="11"/><circle cx="282" cy="128" r="8"/></g>
+<rect x="270" y="163" width="24" height="24" rx="2" fill="#97eccd"/><path d="M300 170q31-42 62 0" stroke="#97eccd" stroke-width="2" stroke-dasharray="5 5" fill="none"/><rect x="350" y="163" width="24" height="24" rx="2" fill="none" stroke="#97eccd" stroke-width="2"/>
+<text fill="#c2d1d6" font-size="16" x="267" y="219">Pick</text><text fill="#c2d1d6" font-size="16" x="342" y="219">Place</text></svg>
+<figcaption>Task schematic. The project was demonstrated in simulation.</figcaption></figure></details></div>
+</article>
+<article class="case" id="rescue">
+<div><p class="label">Introduction to Systems Engineering · Summer 2026</p><h2>Search-and-rescue drone concept</h2><p class="result">I modeled <strong>three concurrent search activities</strong> and wrote operational requirements with verification methods.</p>
+<p>Our team developed a concept for helping park rangers locate lost hikers. The project ended at the design stage, before fabrication or flight testing.</p>
+<h3>Design decision</h3><p>I modeled scanning, position reporting, and monitoring environmental conditions as concurrent activities. That made it clear that reporting a candidate did not have to interrupt the search.</p>
+
+<ul class="tags" aria-label="Tools and methods"><li>Functional analysis</li><li>Requirements traceability</li><li>Verification planning</li><li>draw.io</li></ul></div>
+<figure><svg viewBox="0 0 420 237" role="img" aria-labelledby="rescue-art"><title id="rescue-art">Search phase forks into simultaneous scanning, position reporting, and terrain monitoring</title><g fill="none" stroke="#97eccd" stroke-width="2"><path d="M210 71v30M72 140v-39h276v39M210 101v39"/></g>
+<g fill="#20323a" stroke="#59717a" stroke-width="2"><rect x="132" y="22" width="156" height="49" rx="8"/><rect x="9" y="140" width="126" height="65" rx="8"/><rect x="147" y="140" width="126" height="65" rx="8"/><rect x="285" y="140" width="126" height="65" rx="8"/></g>
+<g text-anchor="middle" fill="#e9f3f3" font-size="17"><text x="210" y="53">Conduct search</text><text x="72" y="179">Scan area</text><text x="210" y="169">Report<tspan x="210" dy="20">position</tspan></text><text x="348" y="169">Monitor<tspan x="348" dy="20">terrain</tspan></text></g></svg>
+<figcaption>Simplified sketch of the concurrent search activities.</figcaption></figure>
+</article>
+<article class="case" id="exoskeleton">
+<div><p class="label">City College of New York · Spring 2021</p><h2>Elbow exoskeleton controls</h2><p class="result">I tested <strong>three control modes</strong> on the lab kit, including a position sweep from 0° to 150° and back.</p>
+<p>I assembled and tested a wearable elbow exoskeleton using a kit from CCNY’s Advanced Mechatronics Lab. I calibrated the load cell against known weights and ran three control experiments: position control, admittance control, and a virtual wall.</p>
+<h3>What the tests showed</h3><p>In the admittance test, the servo moved the joint in response to applied force. The virtual-wall test explored how a controller can resist movement at a prescribed boundary.</p>
+
+<ul class="tags" aria-label="Tools and methods"><li>Arduino Uno</li><li>Load-cell calibration</li><li>Servo feedback</li><li>Admittance control</li></ul></div>
+<figure><img src="elbow-cad.jpg" width="574" height="523" style="display:block;width:100%;height:auto;border-radius:.65rem" alt="CAD rendering of the bent elbow exoskeleton with slotted brackets for adjustable straps"><figcaption>My proposed strap-based exoskeleton design from Figure 3 of the lab report. I used the lab kit for the controller tests.</figcaption></figure>
+</article>
+<article class="case" id="jumping-mechanism">
+<div><p class="label">City College of New York · Team project</p><h2>Jumping mechanism</h2><p class="result">Our prototype completed <strong>20+ jumps in 10 seconds</strong> against a minimum of three.</p>
+<p>Our two-person team built a battery-powered mechanism with 3D-printed PLA parts. Its jumps averaged 0.10 inches in height. The challenge was to load and release the springs repeatedly with a continuously rotating motor.</p>
+<h3>Using slip as a trigger</h3>
+<p>We covered part of a motor-driven wheel with rubber. As the rubber gripped a spoke, the wheel pulled the upper frame down and loaded the torsion springs. When the bare section reached the spoke, the wheel slipped. The springs released, launching the mechanism. The rubber then caught the spoke again to start the next cycle.</p>
+
+<ul class="tags" aria-label="Tools and methods"><li>SolidWorks Motion</li><li>3D printing</li><li>Prototype testing</li></ul></div>
+<div class="media"><figure><video controls playsinline preload="none" poster="jump.jpg" aria-label="Physical test of the assembled prototype"><source src="jump.mp4" type="video/mp4"><a href="jump.mp4">Open video</a></video><figcaption>Physical test of the assembled prototype. The ruler beside the frame provides a reference for jump height.</figcaption></figure><details><summary>Prototype photo</summary><figure><img src="jumping-mechanism.jpg" width="960" height="1280" style="display:block;width:100%;height:auto;border-radius:.65rem" alt="Side view of the red printed frame with a torsion spring between the plates and a battery mounted above the motor"><figcaption>Assembled prototype with onboard battery and spring release.</figcaption></figure></details></div>
+</article>
+<section id="skills" aria-labelledby="technical"><h2 id="technical">Technical skills</h2>
+<dl>
+<dt>Robotics</dt><dd>ROS 2, Gazebo, RViz, LiDAR, A* path planning</dd>
+<dt>Programming &amp; controls</dt><dd>Python, MATLAB, Arduino, feedback control</dd>
+<dt>Mechanical design</dt><dd>SolidWorks, CAD, motion studies, 3D printing</dd>
+<dt>Systems engineering</dt><dd>Requirements traceability, functional decomposition, verification planning</dd>
+<dt>Development tools</dt><dd>Docker, Linux</dd>
+</dl></section>
+</main>
+<footer><div class="wrap"><p>Umut Ayyildiz · Selected engineering projects</p><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
